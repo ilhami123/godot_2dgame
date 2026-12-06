@@ -1,0 +1,221 @@
+[gd_scene load_steps=21 format=3 uid="uid://dk1fgc3auc27"]
+
+[ext_resource type="Texture2D" uid="uid://c3qwfk1k36xii" path="res://assets/sprites/coin.png" id="1_krdfm"]
+[ext_resource type="Script" uid="uid://dg16c1vj6ob1w" path="res://scripts/coin.gd" id="1_w2cct"]
+[ext_resource type="AudioStream" uid="uid://cbh5ka3ji3agw" path="res://assets/sounds/coin.wav" id="3_qsvk8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w2cct"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qsvk8"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_py3sq"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_chpcy"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ggg63"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wckxt"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w5cli"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6nffu"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ct17a"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(128, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6eudv"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(144, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psaa4"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(160, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2s2hy"]
+atlas = ExtResource("1_krdfm")
+region = Rect2(176, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h2hi2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w2cct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qsvk8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_py3sq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_chpcy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ggg63")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wckxt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w5cli")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6nffu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ct17a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6eudv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psaa4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2s2hy")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fa2ct"]
+radius = 4.0
+
+[sub_resource type="Animation" id="Animation_chpcy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../AnimatedSprite2D:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_py3sq"]
+resource_name = "pickup"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../AnimatedSprite2D:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("..")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.03333),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"queue_free"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ggg63"]
+_data = {
+&"RESET": SubResource("Animation_chpcy"),
+&"pickup": SubResource("Animation_py3sq")
+}
+
+[node name="coin2_0" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_w2cct")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_h2hi2")
+autoplay = "default"
+frame_progress = 0.979442
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_fa2ct")
+
+[node name="pickupsound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_qsvk8")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+root_node = NodePath("../pickupsound")
+libraries = {
+&"": SubResource("AnimationLibrary_ggg63")
+}
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
